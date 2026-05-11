@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>💻 LMS</h2>
+
+        <ul>
+
+            <li>
+                <a href="index.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="lab.html">
+                    Labs
+                </a>
+            </li>
+
+            <li>
+                <a href="pc.html">
+                    PCs
+                </a>
+            </li>
+
+            <li>
+                <a href="issue.html">
+                    Issues
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main-content">
+
+        <!-- Top -->
+
+        <div class="top-bar">
+
+            <h1>
+                📊 Dashboard
+            </h1>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h2 id="totalLabs">0</h2>
+
+                <p>Total Labs</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="totalPCs">0</h2>
+
+                <p>Total PCs</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="totalIssues">0</h2>
+
+                <p>Total Issues</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="workingPCs">0</h2>
+
+                <p>Working PCs</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="repairPCs">0</h2>
+
+                <p>Repair PCs</p>
+
+            </div>
+
+        </div>
+
+        <!-- Recent Issues -->
+
+        <div class="table-container">
+
+            <h2>
+                Recent Issues
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>PC</th>
+                        <th>Issue Type</th>
+                        <th>Status</th>
+                        <th>Date</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="issueTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

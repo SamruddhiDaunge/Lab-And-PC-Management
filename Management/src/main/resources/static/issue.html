@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Issue Management</title>
+
+    <link rel="stylesheet" href="issue.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- =========================
+             TOP BAR
+        ========================== -->
+
+        <div class="top-bar">
+
+            <h1>
+                🛠️ Issue Management System
+            </h1>
+
+            <div class="right-section">
+
+                <!-- Filter -->
+
+                <div class="filter-box">
+
+                    <label>Select PC:</label>
+
+                    <select id="pcFilter">
+
+                        <option value="all">
+                            All PCs
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Dashboard Button -->
+
+              
+
+            </div>
+
+        </div>
+
+        <!-- =========================
+             FORM
+        ========================== -->
+
+        <div class="form-container">
+
+            <!-- Select PC -->
+
+            <select id="pcId">
+
+                <option value="">
+                    Select PC
+                </option>
+
+            </select>
+
+            <!-- Issue Type -->
+
+            <input type="text"
+                   id="type"
+                   placeholder="Issue Type">
+
+            <!-- Description -->
+
+            <input type="text"
+                   id="desc"
+                   placeholder="Issue Description">
+
+            <!-- Issue Status -->
+
+            <select id="status">
+
+                <option value="Pending">
+                    Pending
+                </option>
+
+                <option value="Resolved">
+                    Resolved
+                </option>
+
+            </select>
+
+            <!-- PC Condition -->
+
+            <select id="pcCondition">
+
+                <option value="Working">
+                    Working
+                </option>
+
+                <option value="Repair">
+                    Repair
+                </option>
+
+                <option value="Not Working">
+                    Not Working
+                </option>
+
+            </select>
+
+            <!-- Add Button -->
+
+            <button onclick="addIssue()">
+
+                Add Issue
+
+            </button>
+
+        </div>
+
+        <!-- =========================
+             TABLE
+        ========================== -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>PC No</th>
+
+                        <th>Issue Type</th>
+
+                        <th>Description</th>
+
+                        <th>Date</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="issueTable">
+
+                    <!-- Dynamic Data -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+     <button class="back-btn"
+                        onclick="goDashboard()">
+
+                    Back
+                </button>
+    <script src="issue.js"></script>
+
+</body>
+
+</html>

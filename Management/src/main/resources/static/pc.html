@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>PC Management</title>
+
+    <link rel="stylesheet" href="pc.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Top Bar -->
+
+        <div class="top-bar">
+
+            <h1>💻 PC Management System</h1>
+
+            <div class="filter-box">
+
+                <label>Select Lab:</label>
+
+                <select id="labFilter">
+                    <option value="all">All Labs</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Form -->
+
+        <div class="form-container">
+
+            <input type="text" id="processor" placeholder="Processor">
+
+            <input type="number" id="ram" placeholder="RAM">
+
+            <input type="number" id="storage" placeholder="Storage">
+
+            <input type="text" id="os" placeholder="Operating System">
+
+            <select id="status">
+
+                <option value="Working">Working</option>
+                <option value="Repair">Repair</option>
+                <option value="Not Working">Not Working</option>
+
+            </select>
+
+            <select id="labId">
+
+            </select>
+
+            <button onclick="addPC()">Add PC</button>
+
+        </div>
+
+        <!-- Table -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>PC No</th>
+                        <th>Lab</th>
+                        <th>Processor</th>
+                        <th>RAM</th>
+                        <th>Storage</th>
+                        <th>OS</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="pcTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+    
+    <button class="back-btn" onclick="goDashboard()">
+    Back
+    </button>
+
+    <script src="pc.js"></script>
+
+</body>
+
+</html>

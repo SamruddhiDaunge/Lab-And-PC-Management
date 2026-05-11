@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Top */
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.top-bar h1{
+    font-size:32px;
+}
+
+.filter-box{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    font-weight:bold;
+}
+
+select{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#dbe7b5;
+    cursor:pointer;
+}
+
+/* Form */
+
+.form-container{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.form-container input,
+.form-container select{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.form-container button{
+    background:#2db82d;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.form-container button:hover{
+    background:#249924;
+}
+
+/* Table */
+
+.table-container{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#eef0d7;
+}
+
+th{
+    padding:15px;
+    text-align:left;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#fafafa;
+}
+
+/* Status */
+
+.status{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+}
+
+.green{
+    background:green;
+}
+
+.orange{
+    background:orange;
+}
+
+.red{
+    background:red;
+}
+
+/* Buttons */
+
+.action-btn{
+    padding:8px 12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:red;
+}
+.back-btn{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    background:#1d976c;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#157a58;
+}

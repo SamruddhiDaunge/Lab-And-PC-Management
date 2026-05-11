@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lab Management</title>
+
+    <link rel="stylesheet" href="lab.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Top Bar -->
+
+        <div class="top-bar">
+
+            <div class="title">
+                💻 Lab Management System
+            </div>
+
+        </div>
+
+        <!-- Form -->
+
+        <div class="form-container">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Lab Name">
+
+            <input type="number"
+                   id="capacity"
+                   placeholder="Capacity">
+
+            <input type="text"
+                   id="incharge"
+                   placeholder="Incharge">
+
+            <input type="text"
+                   id="department"
+                   placeholder="Department">
+
+            <button onclick="addLab()">
+                Add Lab
+            </button>
+
+        </div>
+
+        <!-- Card -->
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <h2>Lab Management</h2>
+
+            </div>
+
+            <!-- Table -->
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Lab Name</th>
+                        <th>Capacity</th>
+                        <th>Incharge</th>
+                        <th>Department</th>
+                        <th>Total PCs</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="labTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <button class="back-btn" onclick="goDashboard()">
+    Back
+    </button>
+
+
+    <script src="lab.js"></script>
+
+</body>
+
+</html>
